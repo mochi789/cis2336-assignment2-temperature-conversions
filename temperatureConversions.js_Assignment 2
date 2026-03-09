@@ -1,0 +1,23 @@
+/*    CIS 2336 Spring 2026 Assignment 2
+
+      Celsius <-> Farenheit Coverter
+      Author: Nadia Cruz
+      Date: March 9, 2026
+
+      Filename: temperatureConversions.js
+ */
+
+      function fahrenheitToCelsius(fTemp) {
+        let celsius = (fTemp - 32) * 5/9;
+        return celsius;
+    }
+    
+    function celsiusToFahrenheit(cTemp) {
+        let fahrenheit = (cTemp * 9/5) + 32;
+        return fahrenheit;
+    }
+    
+    console.log(fahrenheitToCelsius(32));
+    console.log(fahrenheitToCelsius(212));
+    console.log(celsiusToFahrenheit(0));
+    console.log(celsiusToFahrenheit(100));
